@@ -9,7 +9,7 @@ import telebot
 from telebot import types
 
 # ================= CONFIGURATION =================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8635335052:AAFBTPfuWZI1tcUFxUyTyCbsQVW376EY7ko")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9188629288:AAEkoXLz8EznPzVjKjaJKHhvS1JPyXNyrzM")
 OWNER_ID = int(os.environ.get("OWNER_ID", "6632236983"))
 OWNER_USERNAME = "@RAHU_LKING89"
 
